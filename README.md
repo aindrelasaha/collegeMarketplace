@@ -144,7 +144,7 @@ Want to try the app without setting up the development environment? Download our
 
 1. **Clone the repository** 📥
 ```bash
-git clone https://github.com/PATELJAY31/trade_final.git
+git clone https://github.com/aindrelasaha/collegeMarketplace
 cd trade_final
 ```
 
@@ -252,7 +252,7 @@ service cloud.firestore {
 
 Need help? We're here to assist!
 
-- 📧 Email: jaypatel3261@gmail.com
+- 📧 Email: aindrelasaha22p@gmail.com
 - 🐛 Report issues on GitHub
 
 ---
